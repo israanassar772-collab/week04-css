@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IsraaNassar-CV-2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        /* TODO 1: page and font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0f0f1a;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+
+        /* TODO 6: container shadow */
+        .cv-container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: #16162a;
+            border-radius: 12px;
+            box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* TODO 2: gradient header */
+        .cv-header {
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 12px;
+        }
+
+        .cv-header figure {
+            margin: 20px 0 0;
+        }
+
+        /* TODO 7: round profile image */
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid #4caf50;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        }
+
+        /* TODO 3: skills as tags */
+        .skills {
+            padding: 0;
+        }
+
+        .skills li {
+            list-style: none;
+            display: inline-block;
+            background: #4caf50;
+            color: #0f0f1a;
+            font-weight: 600;
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+        }
+
+        /* TODO 4: table */
+        table {
+            border-collapse: collapse;
+            width: 100%;
+        }
+
+        th, td {
+            border: 1px solid #444;
+            padding: 10px;
+        }
+
+        th {
+            background-color: #1a1a2e;
+        }
+
+        tr:nth-child(even) {
+            background-color: #1f1f33;
+        }
+
+        /* TODO 5: links */
+        a {
+            color: #4caf50;
+            text-decoration: none;
+        }
+
+        a:hover {
+            color: #81c784;
+            text-decoration: underline;
+        }
+
+        hr {
+            border: 0;
+            border-top: 1px solid #2a2a40;
+            margin: 25px 0;
+        }
+    </style>
+</head>
+<body>
+<div class="cv-container">
+
+    <header class="cv-header">
+        <h1>إسراء منهل صلاح نصار</h1>
+        <h2>طالبة تخصص نظم معلومات إدارية وتجارية معاصرة</h2>
+        <h2>المستوى <strong>الرابع</strong></h2>
+
+        <figure>
+            <img class="profile-img" src="assets/images/israa.jpg" alt="صورة شخصية لإسراء نصار">
+            <figcaption>إسراء نصار</figcaption>
+        </figure>
+    </header>
+
+    <h2>نبذة عني</h2>
+    <p>
+        طالبة في السنة الرابعة بجامعة الأقصى، مهتمة بالذكاء الاصطناعي والتصميم الجرافيكي
+        وتجربة المستخدم وتصميم الواجهات (UX/UI).
+    </p>
+    <hr>
+
+    <h2>المهارات</h2>
+    <ul class="skills">
+        <li>تصميم جرافيك</li>
+        <li>تجربة المستخدم وتصميم الواجهات</li>
+        <li>إدخال البيانات وتنظيمها</li>
+        <li>Power BI</li>
+        <li>Microsoft Excel</li>
+    </ul>
+    <hr>
+
+    <h2>التعليم</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>السنة</th>
+                <th>الجامعة</th>
+                <th>الدرجة العلمية</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2027</td>
+                <td>جامعة الأقصى</td>
+                <td>بكالوريوس نظم معلومات إدارية</td>
+            </tr>
+            <tr>
+                <td>2022</td>
+                <td>مدرسة عوني الحرثاني</td>
+                <td>توجيهي</td>
+            </tr>
+        </tbody>
+    </table>
+    <hr>
+
+    <h2>الخبرات</h2>
+    <ol>
+        <li>متدربة الإعلام الرقمي والتصميم الجرافيكي - مؤسسة سبارك (2026)</li>
+        <li>مدربة متطوعة وجامعة بيانات - فريق ID_PAT (2024)</li>
+        <li>متطوعة - صندوق REACH للتعليم (2024)</li>
+    </ol>
+    <hr>
+
+    <h2>التواصل</h2>
+    <ul>
+        <li><a href="mailto:israanassar772@gmail.com">البريد الإلكتروني</a></li>
+        <li><a href="tel:+972595076848">الهاتف</a></li>
+        <li><a href="https://www.linkedin.com/in/israa-nassar-4b2481363" target="_blank">LinkedIn</a></li>
+        <li><a href="https://github.com/israanassar772-collab" target="_blank">GitHub</a></li>
+    </ul>
+
+</div>
+</body>
+</html>
